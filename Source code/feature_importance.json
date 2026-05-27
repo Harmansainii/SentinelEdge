@@ -1,0 +1,17 @@
+{
+    "is_http": 0.2628820098779946,
+    "has_sensitive_keyword": 0.19811008266435057,
+    "http_with_keyword": 0.1646559648691893,
+    "path_length": 0.11702343094551912,
+    "url_length": 0.10999571391247746,
+    "num_hyphens": 0.05364296248750061,
+    "has_suspicious_tld": 0.0467491264522514,
+    "hostname_length": 0.020677158349163897,
+    "brand_in_subdomain": 0.011038726356711057,
+    "num_dots": 0.005578218727557909,
+    "subdomain_count": 0.005235843007569315,
+    "num_digits_in_domain": 0.0027845294448595225,
+    "has_ip_address": 0.0016262329048551954,
+    "double_slash_redirect": 7.88704765832923e-18,
+    "has_at_symbol": 3.3745837174864973e-18
+}
